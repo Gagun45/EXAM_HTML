@@ -31,7 +31,7 @@ body, button, input {
 }
 .subscribeForm>input:first-child {
     border-radius: 8px;
-    padding: 21px 200px 21px 25px;
+    padding: 21px 25px;
     width: 444px;
     height: 67px;
     font-size: 20px;
