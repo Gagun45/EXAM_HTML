@@ -8,13 +8,44 @@
     list-style-type: none;
     border: none;
 }
-body, button {
+body, button, input {
     font-family: "Plus Jakarta Sans", sans-serif;
 }
 .w-1440 {
     width: 1440px;
     margin: 0 auto;
 }
+/*------------REUSABLE-----------*/
+/*-------subscribe form-----------*/
+.subscribeForm {
+    height: 67px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.subscribeForm>input:first-child {
+    border-radius: 8px;
+    padding: 21px 200px 21px 25px;
+    width: 444px;
+    height: 67px;
+    font-size: 20px;
+    background-color: #fffffe;
+}
+.subscribeForm>input:first-child::placeholder {
+    color: #c0c0c0;
+}
+.subscribeForm>input[type='submit'] {
+    border-radius: 8px;
+    padding: 20px 23px 19px;
+    width: 145px;
+    height: 67px;
+    background-color: #6246ea;
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: capitalize;
+    color: #fffffe;
+}
+/*------------REUSABLE-----------*/
 
 /*-----------------------------------header-----------------------------------*/
 header {
@@ -128,34 +159,6 @@ header .navbar button img{
     font-weight: 400;
     font-size: 20px;
     color: #9a9494;
-}
-.hero form {
-    height: 67px;
-    display: flex;
-    align-items: center;
-    gap: 20px;
-}
-.hero form>input:first-child {
-    border-radius: 8px;
-    padding: 21px 200px 21px 25px;
-    width: 444px;
-    height: 67px;
-    font-size: 20px;
-    background-color: #fffffe;
-}
-.hero form>input:first-child::placeholder {
-    color: #c0c0c0;
-}
-.hero form>input[type='submit'] {
-    border-radius: 8px;
-    padding: 20px 23px 19px;
-    width: 145px;
-    height: 67px;
-    background-color: #6246ea;
-    font-weight: 700;
-    font-size: 20px;
-    text-transform: capitalize;
-    color: #fffffe;
 }
 .hero>img {
     width: 470px;
@@ -373,32 +376,4 @@ header .navbar button img{
     font-weight: 400;
     font-size: 20px;
     color: #c0c0c0;
-}
-.subscribeSection form {
-    height: 67px;
-    display: flex;
-    align-items: center;
-    gap: 20px;
-}
-.subscribeSection form>input:first-child {
-    border-radius: 8px;
-    padding: 21px 200px 21px 25px;
-    width: 444px;
-    height: 67px;
-    font-size: 20px;
-    background-color: #fffffe;
-}
-.subscribeSection form>input:first-child::placeholder {
-    color: #c0c0c0;
-}
-.subscribeSection form>input[type='submit'] {
-    border-radius: 8px;
-    padding: 20px 23px 19px;
-    width: 145px;
-    height: 67px;
-    background-color: #6246ea;
-    font-weight: 700;
-    font-size: 20px;
-    text-transform: capitalize;
-    color: #fffffe;
 }
