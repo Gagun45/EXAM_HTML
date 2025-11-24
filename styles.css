@@ -164,3 +164,86 @@ header .navbar button img{
     height: 387px;
     margin: 250px 0 263px 0;
 }
+/*----------------------------------------------categories-----------------------------------------*/
+.categories {
+    background-color: #eff0f3;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    gap:50px;
+}
+.categoriesHeading {
+    width: 1252px;
+    height: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #2b2c34;
+}
+.categoriesHeading h2 {
+    font-weight: 700;
+    font-size: 24px;
+    text-transform: capitalize;
+}
+.categoriesHeading a {
+    font-weight: 700;
+    font-size: 20px;
+    padding-right: 25px;
+    text-transform: capitalize;
+    position: relative;
+}
+.categoriesHeading a svg {
+    position: absolute;
+    right: 7px;
+    top: 9px;
+}
+.catCards {
+    width: 1248px;
+    height: 280px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.catCard {
+    border-radius: 8px;
+    width: 220px;
+    height: 280px;
+    background-color: #fffffe;
+    padding: 65px 0 95px 30px;
+    box-shadow: 4px 6px 13px 0 rgba(215, 215, 215, 0.25);
+}
+.catCard.activeCat {
+    background-color: #6246ea;
+    box-shadow: 4px 6px 13px 0 rgba(113, 113, 113, 0.25);
+}
+.catCardContent {
+    height: 120px;
+    width: fit-content;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: space-between;
+}
+.catCardContent .imgWrapper {
+    border-radius: 7px;
+    background-color: #fffffe;
+    height: 60px;
+    width: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.catCard h3 {
+    font-weight: 700;
+    font-size: 24px;
+    text-transform: capitalize;
+    color: #2b2c34;
+}
+.catCard:nth-child(2) h3 {
+    color: #232323;
+}
+.catCard.activeCat h3 {
+    color: #fffffe;
+}
