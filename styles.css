@@ -15,6 +15,7 @@ body, button {
     width: 1440px;
     margin: 0 auto;
 }
+
 /*-----------------------------------header-----------------------------------*/
 header {
     z-index: 10;
@@ -56,7 +57,6 @@ header nav ul li:last-child a img {
     width: 17px;
     height: 17px;
 }
-
 header .navbar button {
     border-radius: 4px;
     padding: 10px 17px;
@@ -76,7 +76,6 @@ header .navbar button img{
     width: 24px;
     height: 24px;
 }
-
 .logo {
     margin-top: 26px;
     font-weight: 600;
@@ -90,7 +89,6 @@ header .navbar button img{
 }
 
 /*-----------------------hero-----------------------------*/
-
 .hero {
     background-color: #eff0f3;
     padding: 0 95px;
@@ -131,7 +129,6 @@ header .navbar button img{
     font-size: 20px;
     color: #9a9494;
 }
-
 .hero form {
     height: 67px;
     display: flex;
@@ -165,6 +162,7 @@ header .navbar button img{
     height: 387px;
     margin: 250px 0 263px 0;
 }
+
 /*----------------------------------------------categories-----------------------------------------*/
 .categories {
     background-color: #eff0f3;
@@ -174,31 +172,6 @@ header .navbar button img{
     align-items: center;
     height: 500px;
     gap:50px;
-}
-.categoriesHeading {
-    width: 1252px;
-    height: 35px;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    color: #2b2c34;
-}
-.categoriesHeading h2 {
-    font-weight: 700;
-    font-size: 24px;
-    text-transform: capitalize;
-}
-.categoriesHeading a {
-    font-weight: 700;
-    font-size: 20px;
-    padding-right: 25px;
-    text-transform: capitalize;
-    position: relative;
-}
-.categoriesHeading a svg {
-    position: absolute;
-    right: 7px;
-    top: 9px;
 }
 .catCards {
     width: 1248px;
@@ -247,4 +220,104 @@ header .navbar button img{
 }
 .catCard.activeCat h3 {
     color: #fffffe;
+}
+
+/*----------------------------------------------articlesSection-----------------------------------------*/
+.articlesSection {
+    margin: 30px 0 80px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+.articlesSectionHeading {
+    width: 1252px;
+    height: 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #2b2c34;
+}
+.articlesSectionHeading h2 {
+    font-weight: 700;
+    font-size: 24px;
+    text-transform: capitalize;
+}
+.articlesSectionHeading a {
+    font-weight: 700;
+    font-size: 20px;
+    padding-right: 25px;
+    text-transform: capitalize;
+    position: relative;
+}
+.articlesSectionHeading a svg {
+    position: absolute;
+    right: 7px;
+    top: 9px;
+}
+.articles {
+    width: 1248px;
+    height: 425px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.articles article {
+    border-radius: 12px;
+    padding: 20px;
+    width: 300px;
+    height: 425px;
+    display: flex;
+    flex-direction: column;
+    background-color: #fffffe;
+}
+.articles article.active {
+    box-shadow: 4px 6px 13px 0 rgba(215, 215, 215, 0.25);
+}
+.articles article>img {
+    width: 260px;
+    height: 198px;
+}
+
+.articles article h3 {
+    margin-top: 25px;
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: capitalize;
+    color: #2b2c34;
+}
+.userInfo {
+    margin-top: auto;
+    width: 260px;
+    height: 57px;
+    display: flex;
+    justify-content: space-between;
+    gap: 15px
+}
+.userInfo img {
+    height: 57px;
+    width: 57px;
+}
+.userInfo>div {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 184px;
+    height: 46px;
+}
+.userInfo>div>span:first-of-type {
+    font-weight: 600;
+    font-size: 16px;
+    color: #2b2c34;
+}
+.userInfo>div>span:last-of-type {
+    font-weight: 400;
+    font-size: 14px;
+    text-transform: capitalize;
+    color: #2b2c34;
+}
+.userInfo .middot {
+    position: relative;
+    top: -1px;
 }
