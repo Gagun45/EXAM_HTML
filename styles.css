@@ -197,7 +197,7 @@ header .navbar button img{
     padding: 65px 0 95px 30px;
     box-shadow: 4px 6px 13px 0 rgba(215, 215, 215, 0.25);
 }
-.catCard.activeCat {
+.catCard:hover {
     background-color: #6246ea;
     box-shadow: 4px 6px 13px 0 rgba(113, 113, 113, 0.25);
 }
@@ -227,7 +227,7 @@ header .navbar button img{
 .catCard:nth-child(2) h3 {
     color: #232323;
 }
-.catCard.activeCat h3 {
+.catCard:hover h3 {
     color: #fffffe;
 }
 
@@ -281,7 +281,7 @@ header .navbar button img{
     flex-direction: column;
     background-color: #fffffe;
 }
-.articles article.active {
+.articles article:hover {
     box-shadow: 4px 6px 13px 0 rgba(215, 215, 215, 0.25);
 }
 .articles article>img {
