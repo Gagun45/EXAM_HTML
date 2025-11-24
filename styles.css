@@ -17,6 +17,7 @@ body, button {
 }
 /*-----------------------------------header-----------------------------------*/
 header {
+    z-index: 10;
     width: 1440px;
     position: fixed;
     top: 0;
