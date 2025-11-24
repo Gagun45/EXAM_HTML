@@ -8,6 +8,12 @@
     list-style-type: none;
     border: none;
 }
+html {
+    scroll-behavior: smooth;
+}
+button, input[type='submit'] {
+    cursor: pointer;
+}
 body, button, input {
     font-family: "Plus Jakarta Sans", sans-serif;
 }
@@ -377,3 +383,82 @@ header .navbar button img{
     font-size: 20px;
     color: #c0c0c0;
 }
+
+/*-------------footer------------------*/
+footer {
+    width: 1440px;
+    background-color: #e4e5e9;
+    display: flex;
+    flex-direction: column;
+    padding: 70px 95px 26px;
+}
+.footerMainContentWrapper {
+    width: 1249px;
+    height: 245px;
+    display: flex;
+    justify-content: space-between;
+}
+.contacts h2 {
+    font-weight: 600;
+    font-size: 36px;
+    color: #001858;
+}
+.contacts h2>span {
+    font-weight: 700;
+    font-size: 18px;
+    color: #6246ea;
+}
+.contacts p {
+    margin: 20px 0;
+    font-weight: 400;
+    font-size: 18px;
+    color: #2b2c34;
+}
+.socials ul {
+    height: 30px;
+    display: flex;
+    align-items: center;
+    gap: 30px
+}
+
+footer nav {
+    display: flex;
+    gap: 95px;
+}
+footer nav .quickLinks {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+footer nav .quickLinks h3 {
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: uppercase;
+    color: #2b2c34;
+}
+footer nav .quickLinks ul {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+
+}
+footer nav .quickLinks ul a {
+    font-weight: 400;
+    font-size: 18px;
+    color: #2b2c34;
+}
+footer .horizontalBar {
+    height: 2px;
+    background-color: #c0c0c0;
+    width: 100%;
+    margin-top: 50px;
+}
+
+footer .copyright {
+    margin-top: 26px;
+    font-weight: 400;
+    font-size: 14px;
+    color: #2b2c34;
+}
+
+
