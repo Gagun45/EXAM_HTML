@@ -335,3 +335,70 @@ header .navbar button img{
     background-color: #6246ea;
     color: #fffffe;
 }
+
+/*------------------subscribeSection----------------*/
+.subscribeSection {
+    background-color: #eff0f3;
+    width: 1440px;
+    height: 453px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    text-align: center;
+}
+.subscribeSection .imgWrapper {
+    width: 130px;
+    height: 130px;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    border-radius: 50%;
+    background-color: #fffffe;
+}
+.subscribeSection .imgWrapper img {
+    width: 80px;
+    height: 106px;
+}
+
+.subscribeSection h2 {
+    font-weight: 700;
+    font-size: 36px;
+    text-transform: capitalize;
+    color: #2b2c34;
+    margin-bottom: 10px;
+}
+.subscribeSection p {
+    font-weight: 400;
+    font-size: 20px;
+    color: #c0c0c0;
+}
+.subscribeSection form {
+    height: 67px;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.subscribeSection form>input:first-child {
+    border-radius: 8px;
+    padding: 21px 200px 21px 25px;
+    width: 444px;
+    height: 67px;
+    font-size: 20px;
+    background-color: #fffffe;
+}
+.subscribeSection form>input:first-child::placeholder {
+    color: #c0c0c0;
+}
+.subscribeSection form>input[type='submit'] {
+    border-radius: 8px;
+    padding: 20px 23px 19px;
+    width: 145px;
+    height: 67px;
+    background-color: #6246ea;
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: capitalize;
+    color: #fffffe;
+}
