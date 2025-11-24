@@ -320,3 +320,18 @@ header .navbar button img{
     position: relative;
     top: -1px;
 }
+
+/*------------------MORE ARTICLE BUTTON------------------*/
+.moreArticleBtn {
+    display: flex;
+    margin: 0 auto 80px;
+    border-radius: 8px;
+    padding: 20px 23px 19px;
+    width: 165px;
+    height: 64px;
+    font-weight: 700;
+    font-size: 20px;
+    text-transform: capitalize;
+    background-color: #6246ea;
+    color: #fffffe;
+}
