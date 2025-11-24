@@ -421,7 +421,7 @@ footer {
     gap: 30px
 }
 
-footer nav {
+footer nav>ul {
     display: flex;
     gap: 95px;
 }
